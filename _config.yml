@@ -1,0 +1,8 @@
+title: Awesome India MSME Compliance Checklists
+description: Free open-source compliance checklists for Indian MSMEs — ZED (Bronze/Silver/Gold), ISO 9001 internal audits, FSSAI food compliance, Udyam/CGTMSE subsidies, and 8-digit ITC-HS export compliance.
+url: "https://suryaminpanchal8-spec.github.io"
+baseurl: "/awesome-india-msme-compliance"
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
